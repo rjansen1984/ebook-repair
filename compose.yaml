@@ -16,7 +16,7 @@ services:
       IMPORT_MAP: /books/CleanUp
       BOOK_DROP: /books/BookDrop
       EBOOK_CONVERT: /usr/bin/ebook-convert
-      CHECK_INTERVAL: ${CHECK_INTERVAL}
+      CHECK_INTERVAL: "${CHECK_INTERVAL:-300}"
     volumes:
       - /${BOOK_FOLDER}/CleanUp:/books/CleanUp
       - /${BOOK_FOLDER}/BookDrop:/books/BookDrop
