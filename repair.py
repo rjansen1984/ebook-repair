@@ -15,7 +15,7 @@ logger = logging.getLogger(__name__)
 import_map = Path(os.environ["IMPORT_MAP"])
 book_drop = Path(os.environ["BOOK_DROP"])
 ebook_convert = os.environ.get("EBOOK_CONVERT", "ebook-convert")
-check_interval = int(os.environ.get("CHECK_INTERVAL", "600"))
+check_interval = int(os.environ.get("CHECK_INTERVAL", "300"))
 
 
 def process_file(source: Path) -> None:
